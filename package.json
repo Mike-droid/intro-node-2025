@@ -1,0 +1,17 @@
+{
+  "name": "intro_node_2025",
+  "version": "1.0.0",
+  "description": "Utilidad para fechas en formato timestamp y long time.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "./src/index.js",
+    "date": "node ./src/date.js"
+  },
+  "keywords": [
+    "nodejs",
+    "date"
+  ],
+  "author": "Miguel Reyes <miguelreyesmoreno@hotmail.com>",
+  "license": "MIT"
+}
