@@ -13,5 +13,8 @@
     "date"
   ],
   "author": "Miguel Reyes <miguelreyesmoreno@hotmail.com>",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@deepgram/sdk": "^4.11.1"
+  }
 }
