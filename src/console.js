@@ -25,3 +25,18 @@ console.table([
 	{ nombre: 'Miguel', edad: 30 },
 	{ nombre: 'Ana', edad: 25 },
 ]);
+
+console.count('contador');
+console.count('contador');
+console.count('contador');
+console.countReset('contador');
+console.count('contador');
+
+console.group('grupo principal');
+console.log('Mensaje en el grupo principal');
+console.group('subgrupo');
+console.log('Mensaje en el subgrupo');
+console.groupEnd('subgrupo');
+console.groupEnd('grupo principal');
+
+console.clear();
