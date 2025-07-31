@@ -16,5 +16,6 @@
   "license": "MIT",
   "dependencies": {
     "@deepgram/sdk": "^4.11.1"
-  }
+  },
+  "type": "module"
 }
